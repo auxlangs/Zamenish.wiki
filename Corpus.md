@@ -1,2 +1,2 @@
-- [Fundamenta_Krestomatio_1905](Fundamenta_Krestomatio_1905)
+- [Fundamenta Krestomatio de la zamena lingvo](Fundamenta-Krestomatio-de-la-zamena-lingvo) (1905)
 - (to be continued)
