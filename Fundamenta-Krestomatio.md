@@ -1,7 +1,15 @@
-# Fundamenta Krestomatio de la zamena lingvo
-> Fundamenta Krestomatio de la lingvo Esperanto
+Transkribata titolo: Fundamenta Krestomatio de la zamena lingvo
+Transkribita al la zamena lingvo en 2022
 
-Fonto: http://esperanto-me.org/Literaturo/krestomatio/Titola_Pagxo.htm
+> Original titolo: Fundamenta Krestomatio de la lingvo Esperanto
+Aŭtoro: L. Zamenhof
+Dua eldono, 1905
+
+Fontoj:
+* https://eo.wikisource.org/wiki/Fundamenta_Krestomatio/Anta%C5%ADparolok
+* https://www.gutenberg.org/ebooks/8224
+* http://esperanto-me.org/Literaturo/krestomatio/Titola_Pagxo.htm
+* 
 
 ## ANTAŬPAROLO
 
@@ -77,3 +85,30 @@ Papero estas blanka. — Blanka papero kuŝas sur la tablo. — La blanka papero
 Du homoj povas pli multe fari ol unu. — Mi havas nur unu buŝon, sed mi havas du orelojn. — Li promenas kun tri hundoj. — Li faris ĉion per la dek fingroj de siaj manoj. — El ŝiaj multaj infanoj unuj estas bonaj kaj aliaj estas malbonaj. — Kvin kaj sep faras dek du. — Dek kaj dek faras dudek. — Kvar kaj dek ok faras dudek du. — Tridek kaj kvardek kvin faras sepdek kvin. — Mil okcent naŭdek tri. — Li havas dek unu infanojn. — Sesdek minutoj faras unu horon, kaj unu minuto konsistas el sesdek sekundoj. — Januaro estas la unua monato de la jaro, Aprilo estas la kvara, Novembro estas la dek-unua, Decembro estas la dek-dua. — La dudeka (tago) de Februaro estas la kvindek-unua tago de la jaro. — La sepan tagon de la semajno **Diiĉo** elektis, ke ĝi estu pli sankta, ol la ses unuaj tagoj. — Kion **Diiĉo** kreis en la sesa tago? — Kiun daton ni havas hodiaŭ? — Hodiaŭ estas la dudek sepa (tago) de Marto. — **Ĝorĝ Ŭaŝington** estis naskita la dudek duan de Februaro de la jaro mil sepcent tridek dua.
 
 > §7. Du homoj povas pli multe fari ol unu. — Mi havas nur unu buŝon, sed mi havas du orelojn. — Li promenas kun tri hundoj. — Li faris ĉion per la dek fingroj de siaj manoj. — El ŝiaj multaj infanoj unuj estas bonaj kaj aliaj estas malbonaj. — Kvin kaj sep faras dek du. — Dek kaj dek faras dudek. — Kvar kaj dek ok faras dudek du. — Tridek kaj kvardek kvin faras sepdek kvin. — Mil okcent naŭdek tri. — Li havas dek unu infanojn. — Sesdek minutoj faras unu horon, kaj unu minuto konsistas el sesdek sekundoj. — Januaro estas la unua monato de la jaro, Aprilo estas la kvara, Novembro estas la dek-unua, Decembro estas la dek-dua. — La dudeka (tago) de Februaro estas la kvindek-unua tago de la jaro. — La sepan tagon de la semajno **Dio** elektis, ke ĝi estu pli sankta, ol la ses unuaj tagoj. — Kion **Dio** kreis en la sesa tago? — Kiun daton ni havas hodiaŭ? — Hodiaŭ estas la dudek sepa (tago) de Marto. — **Georgo Vaŝington** estis naskita la dudek duan de Februaro de la jaro mil sepcent tridek dua.
+
+## § 7.
+
+Du homoj povas pli multe fari ol unu. — Mi havas nur unu buŝon, sed mi havas du orelojn. — Li promenas kun tri hundoj. — Li faris ĉion per la dek fingroj de siaj manoj. — El ŝiaj multaj infanoj unuj estas bonaj kaj aliaj estas malbonaj. — Kvin kaj sep faras dek du. — Dek kaj dek faras dudek. — Kvar kaj dek ok faras dudek du. — Tridek kaj kvardek kvin faras sepdek kvin. — Mil okcent naŭdek tri. — Li havas dek unu infanojn. — Sesdek minutoj faras unu horon, kaj unu minuto konsistas el sesdek sekundoj. — Januaro estas la unua monato de la jaro, Aprilo estas la kvara, Novembro estas la dek-unua, Decembro estas la dek-dua. — La dudeka (tago) de Februaro estas la kvindek-unua tago de la jaro. — La sepan tagon de la semajno **Diiĉo** elektis, ke ĝi estu pli sankta, ol la ses unuaj tagoj. — Kion **Diiĉo** kreis en la sesa tago? — Kiun daton ni havas hodiaŭ? — Hodiaŭ estas la dudek sepa (tago) de Marto. — **Ĝorĝ Ŭaŝington** estis naskita la dudek duan de Februaro de la jaro mil sepcent tridek dua.
+
+> §7. Du homoj povas pli multe fari ol unu. — Mi havas nur unu buŝon, sed mi havas du orelojn. — Li promenas kun tri hundoj. — Li faris ĉion per la dek fingroj de siaj manoj. — El ŝiaj multaj infanoj unuj estas bonaj kaj aliaj estas malbonaj. — Kvin kaj sep faras dek du. — Dek kaj dek faras dudek. — Kvar kaj dek ok faras dudek du. — Tridek kaj kvardek kvin faras sepdek kvin. — Mil okcent naŭdek tri. — Li havas dek unu infanojn. — Sesdek minutoj faras unu horon, kaj unu minuto konsistas el sesdek sekundoj. — Januaro estas la unua monato de la jaro, Aprilo estas la kvara, Novembro estas la dek-unua, Decembro estas la dek-dua. — La dudeka (tago) de Februaro estas la kvindek-unua tago de la jaro. — La sepan tagon de la semajno **Dio** elektis, ke ĝi estu pli sankta, ol la ses unuaj tagoj. — Kion **Dio** kreis en la sesa tago? — Kiun daton ni havas hodiaŭ? — Hodiaŭ estas la dudek sepa (tago) de Marto. — **Georgo Vaŝington** estis naskita la dudek duan de Februaro de la jaro mil sepcent tridek dua.
+
+## § 8.
+
+Mi havas cent pomojn. — Mi havas centon da pomoj. — Tiu ĉi urbo havas milionon da loĝantoj. — Mi aĉetis dekduon (aŭ dek-duon) da kuleroj kaj du dekduojn da forkoj. — Mil jaroj (aŭ milo da jaroj) faras miljaron. — Unue mi redonas al vi la monon, kiun vi pruntis al mi; due mi dankas vin por la prunto; trie mi petas vin ankaŭ poste prunti al mi, kiam mi bezonos monon. — Por ĉiu tago mi ricevas kvin frankojn, sed por la hodiaŭa tago mi ricevis duoblan pagon, t. e. (=tio estas) dek frankojn. — Kvinoble sep estas tridek kvin. — Tri estas duono de ses. — Ok estas kvar kvinonoj de dek. — Kvar metroj da tiu ĉi ŝtofo kostas naŭ frankojn; tial du metroj kostas kvar kaj duonon frankojn (aŭ da frankoj). — Unu tago estas tricent-sesdek-kvinono aŭ tricent-sesdek-sesono de jaro. — Tiuj ĉi du amikoj promenas ĉiam duope. — Kvinope ili sin ĵetis sur min, sed mi venkis ĉiujn kvin atakantojn. — Por miaj kvar infanoj mi aĉetis dek du pomojn, kaj al ĉiu el la infanoj mi donis po tri pomoj. — Tiu ĉi libro havas sesdek paĝojn; tial, se mi legos en ĉiu tago po dek kvin paĝoj, mi finos la tutan libron en kvar tagoj.
+
+## § 9.
+
+Mi legas. — Ci skribas (anstataŭ « ci » oni uzas ordinare « vi »}, — Li estas knabo, kaj ŝi estas knabino. — La tranĉilo tranĉas bone, ĉar ĝi estas akra. — Ni estas homoj. — Vi estas infanoj. — Ili estas rusoj. — Kie estas la knaboj? — Ili estas en la ĝardeno. — Kie estas la knabinoj? — Ili ankaŭ estas en la ĝardeno. — Kie estas la tranĉiloj? — Ili kuŝas sur la tablo. — Mi vokas la knabon, kaj li venas. — Mi vokas la knabinon, kaj ŝi venas. — La infano ploras, ĉar ĝi volas manĝi. — La infanoj ploras, ĉar ili volas manĝi. — Knabo, vi estas neĝentila. — Sinjoro, vi estas neĝentila. — Sinjoroj, vi estas neĝentilaj. — Mia hundo, vi estas tre fidela. — Oni diras, ke la vero ĉiam venkas. — En la vintro oni hejtas la fornojn. — Kiam oni estas riĉa (aŭ riĉaj), oni havas multajn amikojn.
+
+## § 10.
+
+Li amas min, sed mi lin ne amas. — Mi volis lin bati, sed li forkuris de mi. — Diru al mi vian nomon. — Ne skribu al mi tiajn longajn leterojn. — Venu al mi hodiaŭ vespere. — Mi rakontos al vi historion. — Ĉu vi diros al mi la veron? — La domo apartenas al li. — Li estas mia onklo, ĉar mia patro estas lia frato. — Sinjoro Petro kaj lia edzino tre amas miajn infanojn; mi ankaŭ tre amas (infanojn). — Montru al ili vian novan veston. — Mi amas min mem, vi amas vin mem, li amas sin mem, kaj ĉiu homo amas sin mem. — Mia frato diris al Stefano, ke li amas lin pli, ol sin mem. — Mi zorgas pri ŝi tiel, kiel mi zorgas pri mi mem; sed ŝi mem tute ne zorgas pri si kaj tute sin ne gardas. — Miaj fratoj havis hodiaŭ gastojn; post la vespermanĝo niaj fratoj eliris kun la gastoj el sia domo kaj akompanis ilin ĝis ilia domo. — Mi jam havas mian ĉapelon; nun serĉu vi vian. — Mi lavis min en mia ĉambro, kaj ŝi lavis sin en sia ĉambro. — La infano serĉis sian pupon; mi montris al la infano, kie kuŝas ĝia pupo. — Oni ne forgesas facile sian unuan amon.
+
+## § 11.
+
+Nun mi legas, vi legas kaj li legas; ni ĉiuj legas. — Vi skribas, kaj la infanoj skribas; ili ĉiuj sidas silente kaj skribas. — Hieraŭ mi renkontis vian filon, kaj li ĝentile salutis min. — Hodiaŭ estas sabato, kaj morgaŭ estos dimanĉo. — Hieraŭ estis vendredo, kaj post-morgaŭ estos lundo. — Antaŭ tri tagoj mi vizitis vian kuzon kaj mia vizito faris al li plezuron. — Ĉu vi jam trovis vian horloĝon? — Mi ĝin ankoraŭ ne serĉis; kiam mi finos mian laboron, mi serĉos mian horloĝon, sed mi timas, ke mi ĝin jam ne trovos. — Kiam mi venis al li, li dormis; sed mi lin vekis. — Se mi estus sana, mi estus feliĉa. — Se li scius, ke mi estas tie ĉi, li tuj venus al mi. — Se la lernanto scius bone sian lecionon, la instruanto lin ne punus. — Kial vi ne respondas al mi? Ĉu vi estas surda aŭ muta? — Iru for! — Infano, ne tuŝu la spegulon! — Karaj infanoj, estu ĉiam honestaj! — Li venu, kaj mi pardonos al li. — Ordonu al li, ke li ne babilu. — Petu ŝin, ke ŝi sendu al mi kandelon. — Ni estu gajaj, ni uzu bone la vivon, ĉar la vivo ne estas longa. — Ŝi volas danci. Morti pro la patrujo estas agrable. — La infano ne ĉesas petoli.
+
+## § 12.
+
+Fluanta akvo estas pli pura, ol akvo, staranta senmove. — Promenante sur la strato, mi falis. — Kiam Nikodemo batas Jozefon, tiam Nikodemo estas la batanto kaj Jozefo estas la batato. — Al homo, pekinta senintence, Dio facile pardonas. — Trovinte pomon, mi ĝin manĝis. — La falinta homo ne povis sin levi. — Ne riproĉu vian amikon, ĉar vi mem pli multe meritas riproĉon; li estas nur unufoja mensoginto, dum vi estas ankoraŭ nun ĉiam mensoganto. — La tempo pasinta jam neniam revenos; la tempon venontan neniu ankoraŭ konas. — Venu, ni atendas vin, Savonto de la mondo. — En la lingvo « Esperanto » ni vidas la estontan lingvon helpantan de la tuta mondo. — Aŭgusto estas mia plej amata filo. — Mono havata estas pli grava ol havita. — Pasero kaptita estas pli bona, ol aglo kaptota. — La soldatoj kondukis la arestitojn tra la stratoj. — Li venis al mi tute ne atendite. — Homo, kim oni devas juĝi, estas juĝoto.
+
