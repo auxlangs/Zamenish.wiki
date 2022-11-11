@@ -1,2 +1,2 @@
-- [Fundamenta Krestomatio](Fundamenta Krestomatio)
+- [Fundamenta Krestomatio](Fundamenta-Krestomatio)
 - (to be continued)
