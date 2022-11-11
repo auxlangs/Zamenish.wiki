@@ -1,2 +1,2 @@
-- [Fundamenta Krestomatio (1905)](Fundamenta_Krestomatio_1905)
+- [Fundamenta_Krestomatio_1905](Fundamenta_Krestomatio_1905)
 - (to be continued)
