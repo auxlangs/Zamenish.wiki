@@ -1,2 +1,2 @@
-- Fundamenta Krestomation de la zamena lingvo
+- [Fundamenta Krestomation de la zamena lingvo](Fundamenta Krestomation de la zamena lingvo)
 - (to be continued)
