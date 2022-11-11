@@ -1,4 +1,4 @@
-Transkribata titolo: Fundamenta Krestomatio de la zamena lingvo \
+Transkribita titolo: Fundamenta Krestomatio de la zamena lingvo \
 Transkribita al la zamena lingvo en 2022
 
 > Original titolo: Fundamenta Krestomatio de la lingvo Esperanto \
