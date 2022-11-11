@@ -30,7 +30,7 @@ Atentan tralegon de la Fundamenta Krestomatio mi rekomendas al ĉiu, kiu volas s
 
 > Ĉiuj artikoloj en la Fundamenta Krestomatio estas aŭ skribitaj de mi mem, aŭ — se ili estas skribitaj de aliaj personoj — ili estas korektitaj de mi en tia grado, ke la stilo en ili ne deflankiĝu de la stilo, kiun mi mem uzas.
 
-L. Zamenhof, aŭtoro de la **zamena lingvo**.
+L. Zamenhof, aŭtoro de la **lingvo Esperanto**, kiu estas modelo por la **zamena lingvo**.
 
 > L. Zamenhof,
 > Aŭtoro de la **lingvo Esperanto**.
