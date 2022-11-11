@@ -1,9 +1,12 @@
 Transkribata titolo: Fundamenta Krestomatio de la zamena lingvo
+
 Transkribita al la zamena lingvo en 2022
 
 > Original titolo: Fundamenta Krestomatio de la lingvo Esperanto
-Aŭtoro: L. Zamenhof
-Dua eldono, 1905
+
+> Aŭtoro: L. Zamenhof
+
+> Dua eldono, 1905
 
 Fontoj:
 * https://eo.wikisource.org/wiki/Fundamenta_Krestomatio/Anta%C5%ADparolok
