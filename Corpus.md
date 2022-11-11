@@ -1,2 +1,2 @@
-- [Fundamenta Krestomatio](Fundamenta_Krestomatio)
+- [Fundamenta Krestomatio (1905)]("Fundamenta Krestomatio (1905)")
 - (to be continued)
