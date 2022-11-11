@@ -1,2 +1,2 @@
-- [Fundamenta Krestomatio de la zamena lingvo](Fundamenta Krestomatio de la zamena lingvo)
+- [Fundamenta Krestomatio](Fundamenta Krestomatio)
 - (to be continued)
