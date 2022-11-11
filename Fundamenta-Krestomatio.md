@@ -6,9 +6,10 @@ Aŭtoro: L. Zamenhof \
 Dua eldono, 1905
 
 Fontoj:
-* https://eo.wikisource.org/wiki/Fundamenta_Krestomatio/Anta%C5%ADparolok
 * https://www.gutenberg.org/ebooks/8224
-* http://esperanto-me.org/Literaturo/krestomatio/Titola_Pagxo.htm
+* https://tekstaro.com/
+* https://eo.wikisource.org/wiki/Fundamenta_Krestomatio/
+* https://esperanto-me.org/Literaturo/krestomatio/Titola_Pagxo.htm
 
 ## ANTAŬPAROLO
 
