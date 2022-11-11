@@ -1,7 +1,7 @@
 Transkribita titolo: Fundamenta Krestomatio de la zamena lingvo \
 Transkribita al la zamena lingvo en 2022
 
-> Original titolo: Fundamenta Krestomatio de la lingvo Esperanto \
+> Origina titolo: Fundamenta Krestomatio de la lingvo Esperanto \
 Aŭtoro: L. Zamenhof \
 Dua eldono, 1905
 
