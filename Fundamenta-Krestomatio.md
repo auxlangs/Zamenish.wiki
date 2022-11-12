@@ -13,113 +13,161 @@ Fontoj:
 
 ## Tabelo de la enhavo
 
-**ANTAŬPAROLO** \
-**EKZERCOJ** \
+**ANTAŬPAROLO**
+
+**EKZERCOJ**
+
 **FABELOJ KAJ LEGENDOJ**
+
 - La novaj vestoj de la kingiĉo
 > La novaj vestoj de la **reĝo**
 - Aleksandro Macedona (V. Jabec)
-- Kiu estas la plej bona amiko de la viro?
-- La deveno de la virino
+- Kiu estas la plej bona **amiko** de la **sejpiĉo**?
+> Kiu estas la plej bona **amiko** de la **viro**?
+- La deveno de la **sejpino**
+> La deveno de la **virino**
 - La naskiĝo de la tabako (C. Bachiller)
 - Karagara
-- La virineto de maro
+- La **sejpineto** de maro
+> La virineto de maro
+
 **ANEKDOTOJ**
-RAKONTOJ
-Nokto | 92
-La hejmo de la metiisto | 108
-La forgesita pipo (A. Edelmann) | 117
-Arturo | 122
-La nigra virino | 138
-La karaj braceletoj | 143
-Nur unu vorton | 145
-La porcio da glaciaĵo | 154
-EL LA VIVO KAJ SCIENCOJ
-Bagateloj | 178
-Fingra kalendaro | 208
-El la poŝto | 214
-La loĝejoj de la termitoj | 222
-Korespondado komerca | 227
-Kronika katara konjunktivito | 229
-La sunhorloĝo en Dijon | 235
-ARTIKOLOJ PRI ESPERANTO
-El la unua libro de la lingvo Esperanto | 241
-Plena gramatiko de Esperanto | 254
-Al la historio de la provoj de lingvoj tutmondaj de Leibnitz ĝis la nuna tempo | 256
-Esenco kaj estonteco de la ideo de lingvo internacia | 268
-POEZIO
-L. Zamenhof. — | La espero | 317
-— | La vojo | 318
-— | Al la fratoj | 319
-— | Mia penso | 321
-— | Ho mia kor' | 322
-— | La vojevodo (Mickiewicz) | 323
-— | La rozeto (Goethe) | 325
-— | En nord' unu pino (Heine) | 326
-— | En sonĝo (Heine) | 326
-— | Lorelej' (Heine) | 327
-— | Kanto de studentoj | 323
-— | Al la reĝo | 329
-— | Nokta kanto de soldato (W. Hauff) | 330
-— | Kanto de l'ligo (A. Mozart) | 330
-— | La kapelo (L. Uhland) | 331
-— | La gaja migranto | 332
-— | La vojo (B. N. Delvig) | 339
-Leo Belmont. — | Nokt' en la koro (Byron) | 333
-— | Al brusto, al min (Heine) | 334
-V. Devjatnin. — | Printempo | 335
-— | Ŝipeto | 335
-— | Sciuro kaj papago | 336
-— | Anĝelo (Lermontov) | 336
-— | Husaro (Puŝkin) | 337
-— | Infano de zorgo (Herder) | 341
-— | Espero (Schiller) | 343
-— | Garantio (Schiller) | 344
-A. Dombrowski. — | Mia mizero | 348
-— | Nova kanto | 349
-— | La malliberulo | 350
-M. Goldberg. — | La turo babilona | 351
-— | Nova Dio {S. Frug) | 353
-— | Cigno, ezoko kaj kankro (Krylov) | 359
-A. Grabowski. — | Tri Budrysoj (Mickiewicz) | 360
-— | Revaĵo (P. Dalman) | 361
-— | Excelsior (Longfellow) | 362
-— | La pluva tago (Longfellow) | 364
-— | La sago kaj la kanto (Longfellow) | 364
-— | Sonoriloj de vespero (T. Moore) | 365
-E. Haller. — | Mi rakontis (Vejnberg) | 366
-G. Janowski. — | Mi eliras (Lermontov} | 366
-D. Jegorov. — | Aŭtuno | 367
-F. de Kanaloŝŝy-Lefler. — | Kuŝas somero (Heine) | 368
-A. Kofman. — | Filino de Iftah | 368
-— | La sklavoŝipo (Heine) | 374
-V. Langlet. — | Al la memoro de Józef Wasniewski | 378
-R. Libeks. — | Latva popola kanto | 380
-I. Lojko. — | Malgrand'-rusa kanteto | 380
-— | Profeto (Lermontov) | 381
-F. Lorenc. — | Alaŭdeto (Boheme) | 382
-A. Naumann. — | Mi amis vin | 383
-— | Printempo venos | 384
-Poeteto. — | La Ĉaso | 384
-I. Seleznet. — | Kanto | 385
-— | Ne riproĉu la sorton | 386
-— | Revo | 386
-E. Smetanka. — | La poeto (V. Halek) | 387
-L. Sokolov. — | La velo (Lermontov) | 388
-M. Solovjev. — | Plendo | 388
-— | Tri palmoj (Lermontov) | 389
-K. Svanbom. — | Laŭ sveda melodio | 391
-S. Satunovski. — | Ne diru (Nadson) | 391
-W. Waher. — | Spirita Ŝipo | 392
-J. Wasniewski. — | El la paperujo de miaj fabloj | 391
-E. de Wahl. — | Ĉe l' maro (Heine) | 395
-F. Zamenhof. — | Versaĵo sen fino | 395
-— | Vizito de la steloj sur la tero | 397
-O. Zeidlitz. — | Vespero (A. Nikander) | 402
-L. Zamenhof. — | El Hamleto | 403
-A. Kofman. — | El Iliado | 441
-ALDONO
-Preĝo sub la verda standardo | 459
+
+**RAKONTOJ**
+
+- Nokto
+- La hejmo de la metiisto
+- La forgesita pipo (A. Edelmann)
+- Arturo
+- La nigra virino
+- La karaj braceletoj
+- Nur unu vorton
+- La porcio da glaciaĵo
+
+**EL LA VIVO KAJ SCIENCOJ**
+
+- Bagateloj
+- Fingra kalendaro
+- El la poŝto
+- La loĝejoj de la termitoj
+- Korespondado komerca
+- Kronika katara konjunktivito
+- La sunhorloĝo en Dijon
+
+**ARTIKOLOJ PRI ESPERANTO**
+
+- El la unua libro de la lingvo Esperanto | 241
+- Plena gramatiko de Esperanto | 254
+- Al la historio de la provoj de lingvoj tutmondaj de Leibnitz ĝis la nuna tempo | 256
+- Esenco kaj estonteco de la ideo de lingvo internacia | 268
+
+**POEZIO**
+- L. Zamenhof. 
+  - La espero
+  - La vojo
+  - Al la fratoj
+  - Mia penso
+  - Ho mia kor'
+  - La vojevodo (Mickiewicz)
+  - La rozeto (Goethe)
+  - En nord' unu pino (Heine)
+  - En sonĝo (Heine)
+  - Lorelej' (Heine)
+  - Kanto de studentoj
+  - Al la reĝo
+  - Nokta kanto de soldato (W. Hauff)
+  - Kanto de l'ligo (A. Mozart)
+  - La kapelo (L. Uhland)
+  - La gaja migranto
+  - La vojo (B. N. Delvig)
+- Leo Belmont.
+  - Nokt' en la koro (Byron)
+  - Al brusto, al min (Heine)
+  - V. Devjatnin.
+  - Printempo
+  - Ŝipeto
+  - Sciuro kaj papago
+  - Anĝelo (Lermontov)
+  - Husaro (Puŝkin)
+  - Infano de zorgo (Herder)
+  - Espero (Schiller)
+  - Garantio (Schiller)
+- A. Dombrowski.
+  - Mia mizero
+  - Nova kanto
+  - La malliberulo
+- M. Goldberg. 
+  - La turo babilona
+  - Nova Dio (S. Frug)
+  - Cigno, ezoko kaj kankro (Krylov)
+- A. Grabowski.
+  - Tri Budrysoj (Mickiewicz)
+  - Revaĵo (P. Dalman)
+  - Excelsior (Longfellow)
+  - La pluva tago (Longfellow)
+  - La sago kaj la kanto (Longfellow)
+  - Sonoriloj de vespero (T. Moore)
+- E. Haller
+  - Mi rakontis (Vejnberg)
+  - G. Janowski.
+  - Mi eliras (Lermontov)
+- D. Jegorov.
+  - Aŭtuno
+- F. de Kanaloŝŝy-Lefler.
+  - Kuŝas somero (Heine)
+- A. Kofman.
+  - Filino de Iftah
+  - La sklavoŝipo (Heine)
+- V. Langlet
+  - Al la memoro de Józef Wasniewski
+- R. Libeks.
+  - Latva popola kanto
+- I. Lojko.
+  - Malgrand'
+  - rusa kanteto
+  - Profeto (Lermontov)
+- F. Lorenc.
+  - Alaŭdeto (Boheme)
+- A. Naumann.
+  - Mi amis vin
+  - Printempo venos
+- Poeteto.
+  - La Ĉaso
+- I. Seleznet.
+  - Kanto
+  - Ne riproĉu la sorton
+  - Revo
+- E. Smetanka.
+  - La poeto (V. Halek)
+- L. Sokolov.
+  - La velo (Lermontov)
+- M. Solovjev.
+  - Plendo
+  - Tri palmoj (Lermontov)
+- K. Svanbom.
+  - Laŭ sveda melodio
+- S. Satunovski.
+  - Ne diru (Nadson)
+- W. Waher.
+  - Spirita Ŝipo
+- J. Wasniewski.
+  - El la paperujo de miaj fabloj
+- E. de Wahl.
+  - Ĉe l' maro (Heine)
+- F. Zamenhof.
+  - Versaĵo sen fino
+  - Vizito de la steloj sur la tero
+- O. Zeidlitz.
+  - Vespero (A. Nikander)
+- L. Zamenhof.
+  - El Hamleto
+- A. Kofman.
+  - El Iliado
+
+**ALDONO**
+
+- Preĝo sub la verda standardo
+
 
 ## ANTAŬPAROLO
 
