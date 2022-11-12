@@ -19,17 +19,21 @@ Fontoj:
 
 **FABELOJ KAJ LEGENDOJ**
 
-- La novaj vestoj de la kingiĉo
-> La novaj vestoj de la **reĝo**
+- La novaj vestoj de la **kingiĉo**
 - Aleksandro Macedona (V. Jabec)
 - Kiu estas la plej bona **amiko** de la **sejpiĉo**?
-> Kiu estas la plej bona **amiko** de la **viro**?
 - La deveno de la **sejpino**
-> La deveno de la **virino**
 - La naskiĝo de la tabako (C. Bachiller)
 - Karagara
 - La **sejpineto** de maro
-> La virineto de maro
+
+> - La novaj vestoj de la **reĝo**
+- Aleksandro Macedona (V. Jabec)
+- Kiu estas la plej bona **amiko** de la **viro**?
+- La deveno de la **virino**
+- La naskiĝo de la tabako (C. Bachiller)
+- Karagara
+- La virineto de maro
 
 **ANEKDOTOJ**
 
