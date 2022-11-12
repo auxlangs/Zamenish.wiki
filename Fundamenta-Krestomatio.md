@@ -13,17 +13,18 @@ Fontoj:
 
 ## Tabelo de la enhavo
 
-EKZERCOJ |
--- |
-FABELOJ KAJ LEGENDOJ
-La novaj vestoj de la reĝo | 19
-Aleksandro Macedona (V. Jabec) | 24
-Kiu estas la plej bona amiko de la viro? | 26
-La deveno de la virino | 28
-La naskiĝo de la tabako (C. Bachiller) | 30
-Karagara | 34
-La virineto de maro | 35
-ANEKDOTOJ | 61
+**ANTAŬPAROLO** \
+**EKZERCOJ** \
+**FABELOJ KAJ LEGENDOJ**
+- La novaj vestoj de la kingiĉo
+> La novaj vestoj de la **reĝo**
+- Aleksandro Macedona (V. Jabec)
+- Kiu estas la plej bona amiko de la viro?
+- La deveno de la virino
+- La naskiĝo de la tabako (C. Bachiller)
+- Karagara
+- La virineto de maro
+**ANEKDOTOJ**
 RAKONTOJ
 Nokto | 92
 La hejmo de la metiisto | 108
