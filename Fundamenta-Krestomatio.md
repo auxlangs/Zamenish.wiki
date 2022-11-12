@@ -28,12 +28,12 @@ Fontoj:
 - La **sejpineto** de maro
 
 > - La novaj vestoj de la **reĝo**
-- Aleksandro Macedona (V. Jabec)
-- Kiu estas la plej bona **amiko** de la **viro**?
-- La deveno de la **virino**
-- La naskiĝo de la tabako (C. Bachiller)
-- Karagara
-- La virineto de maro
+> - Aleksandro Macedona (V. Jabec)
+> - Kiu estas la plej bona **amiko** de la **viro**?
+> - La deveno de la **virino**
+> - La naskiĝo de la tabako (C. Bachiller)
+> - Karagara
+> - La virineto de maro
 
 **ANEKDOTOJ**
 
