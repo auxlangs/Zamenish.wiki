@@ -13,8 +13,8 @@ Fontoj:
 
 ## Tabelo de la enhavo
 
-EKZERCOJ | 1
--- | --
+EKZERCOJ |
+-- |
 FABELOJ KAJ LEGENDOJ
 La novaj vestoj de la reĝo | 19
 Aleksandro Macedona (V. Jabec) | 24
