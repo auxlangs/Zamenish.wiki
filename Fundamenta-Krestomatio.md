@@ -33,7 +33,7 @@ Fontoj:
 > - La deveno de la **virino**
 > - La naskiĝo de la tabako (C. Bachiller)
 > - Karagara
-> - La virineto de maro
+> - La **virineto** de maro
 
 **ANEKDOTOJ**
 
