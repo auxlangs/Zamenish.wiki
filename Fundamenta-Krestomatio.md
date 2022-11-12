@@ -8,7 +8,7 @@ Dua eldono, 1905
 Fontoj:
 * https://www.gutenberg.org/ebooks/8224
 * https://tekstaro.com/
-* https://eo.wikisource.org/wiki/Fundamenta_Krestomatio/
+* https://eo.wikisource.org/wiki/Fundamenta_Krestomatio_(1903)
 * https://esperanto-me.org/Literaturo/krestomatio/Titola_Pagxo.htm
 
 ## ANTAŬPAROLO
